@@ -4,8 +4,8 @@ import PackageDescription
 
 let kustomerChatFramework = Target.binaryTarget(
   name: "KustomerChatSDK",
-  url: "https://github.com/kustomer/kustomer-ios/archive/refs/tags/8.3.9.zip",
-  checksum: "59eec9583a03da2f72d0c2a8d5cb804ac9beaa215d711edf92b39e613a699a5f")
+  url: "https://github.com/kustomer/kustomer-ios/archive/refs/tags/27.0.0.zip",
+  checksum: "82bbb7182bfbe2d1ec3e9e9eee7df74bd915d3d5a2da8b29893c527bd6f46df9")
 
 let package = Package(
   name: "kustomer-ios",
